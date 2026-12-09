@@ -35,7 +35,9 @@ created: 2026-08-16
 
 
 
----
+- End-user architecture view of the solution.
+- Explains the solution as a time-flow across phases.
+- Shows what the user must prepare, what happens during runtime stages, what can be re-run, and how to disable/uninstall.
 
 ## App Subsystems & Sliced Specifications
 The following modular App slices are documented in dedicated subdirectories per RULE-DOC-007:

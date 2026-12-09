@@ -97,10 +97,9 @@ $LogRoot = $RuntimeContext.LogRoot
 $StateFile = $RuntimeContext.StateFilePath
 $AssetsRoot = $RuntimeContext.AssetsRoot
 
-# --- Transcript handling ---
 if ($TraceMode) {
-    $timestamp = (Get-Date).ToString("yyyy-MM-dd_HH-mm-ss")
-    $TranscriptPath = Join-Path $LogRoot "Setter_$timestamp.log"
+    $timestamp = (Get-Date).ToString("yyyyMMdd_HHmmss")
+    $TranscriptPath = Join-Path $Global:LogRoot "Setter_$timestamp.log"
     Start-Transcript -Path $TranscriptPath -Force | Out-Null
 }
 
@@ -733,7 +732,10 @@ Update-Phase2State -StateFilePath $StateFile -Status "running" -CurrentPhase "Ph
 
 $LockSignInDeferred = $false
 
-Write-Host "--- File check ---"
+$SystemLogon   = Join-Path $SystemRoot "Logon.jpg"
+$SystemDesktop = Join-Path $SystemRoot "Desktop.jpg"
+
+Write-Host "--- Checking rendered images ---"
 
 if ($DoApplyLockScreen -and -not (Test-Path $LogonRendered)) {
     Write-Host "[X] Missing generated logon image -> $LogonRendered"

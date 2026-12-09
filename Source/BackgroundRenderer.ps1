@@ -124,7 +124,7 @@ else {
 }
 
 if ($TraceMode) {
-    $timestamp = (Get-Date).ToString("yyyy-MM-dd_HH-mm-ss")
+    $timestamp = (Get-Date).ToString("yyyyMMdd_HHmmss")
     $TranscriptPath = Join-Path $LogRoot "Renderer_$timestamp.log"
     Start-Transcript -Path $TranscriptPath -Force | Out-Null
 }
