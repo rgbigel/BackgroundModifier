@@ -295,8 +295,8 @@ Parameterization rule:
 Runtime deployment is managed by the installer component, while development and testing operate directly in-repository:
 
 1. In-Repository Testing & Development:
-   - For development, debugging, and automated test execution, components run directly from `D:\Git_Repositories\BackgroundModifier`.
-   - Shared modules resolve to `D:\Git_Repositories\LCM_Shared`.
+   - For development, debugging, and automated test execution, components run directly from `BackgroundModifier`.
+   - Shared modules resolve to `LCM_Shared`.
 2. Installation & Production Deployment:
    - The production install location is determined and configured exclusively by the dedicated **Install component** (`Install/` / `Installation_LCD`).
    - The deployed runtime contains executables and modules; it does not store live runtime state or logs.
@@ -541,11 +541,11 @@ These patterns are adapted ideas, not direct code imports.
 
 1. **Development & Testing Execution (In-Repository Default)**:
    - For all development, testing, debugging, and quality gate execution, components execute directly from the repository source paths:
-     - Root: `D:\Git_Repositories\BackgroundModifier`
-     - Entrypoints: `D:\Git_Repositories\BackgroundModifier\Source`
-     - Modules: `D:\Git_Repositories\BackgroundModifier\Modules`
-     - Shared Modules: `D:\Git_Repositories\LCM_Shared`
-     - Test Runners: `D:\Git_Repositories\BackgroundModifier\tools`
+     - Root: `BackgroundModifier`
+     - Entrypoints: `BackgroundModifier\Source`
+     - Modules: `BackgroundModifier\Modules`
+     - Shared Modules: `LCM_Shared`
+     - Test Runners: `BackgroundModifier\tools`
 2. **Production Installation & Deployment Governance**:
    - Production install locations are **NOT hardcoded** to any static external path (such as `D:\OneDrive\BTools`).
    - It is the explicit responsibility of the **Install Component** (`Install/` / `Installation_LCD`) to determine, configure, and provision the active installation destination during setup/deployment.

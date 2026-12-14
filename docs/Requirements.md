@@ -1,6 +1,6 @@
 # BackgroundModifier Requirements
 
-Version: 10.0.0
+Version: 10.0.1
 
 ## Scope
 BackgroundModifier must deterministically generate and apply background images that include machine-relevant metadata for operational visibility.
@@ -45,8 +45,8 @@ This requirement set defines the v10 preparation baseline; formal validation is 
 17. Store last critical error in state.json with phase, component, timestamp, full error details, and a human-readable user-visible error message for display to end user.
 
 ### Deployment & Execution Topology
-18. Maintain source code and perform testing directly in repository roots under `Git_Repositories` (`D:\Git_Repositories\BackgroundModifier`).
-19. Shared modules for testing resolve directly to `D:\Git_Repositories\LCM_Shared`.
+18. Maintain source code and perform testing directly in repository roots under `Git_Repositories` (`BackgroundModifier`).
+19. Shared modules for testing resolve directly to `LCM_Shared`.
 20. The final production install and deployment location is not hardcoded and is determined exclusively by the dedicated **Install component** (`Install/` / `Installation_LCD`).
 21. Store live runtime state exclusively under `C:\BackgroundMotives` (state.json, logs, assets).
 22. User-facing exposure (launchers, command links) is managed by the Install component based on Inventory records.

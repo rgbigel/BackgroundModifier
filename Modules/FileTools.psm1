@@ -1,7 +1,7 @@
 <# ============================================================================================
-    Path:       D:\Git_Repositories\BackgroundModifier\Modules
+    Path:       BackgroundModifier\Modules
     Module:     FileTools.psm1
-    Version:    10.0.0
+    Version:    10.0.1
     Author:     Rolf Bercht
 
     Purpose:

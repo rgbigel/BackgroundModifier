@@ -1,6 +1,6 @@
 # BackgroundModifier
 
-Version: 10.0.0
+Version: 10.0.1
 
 Windows dynamic desktop wallpaper and system information overlay modifier.
 
@@ -9,7 +9,7 @@ Windows dynamic desktop wallpaper and system information overlay modifier.
 - **Operating System**: Windows 10/11 x64
 - **PowerShell**: PowerShell 7 (`pwsh.exe` 7.0+)
 - **Git**: Git for Windows
-- **Filesystem**: NTFS filesystem (directory junctions & hardlinks)
+- **Filesystem**: NTFS filesystem (directory links & hardlinks)
 - **Privileges**: Administrator privileges required for desktop wallpaper API and registry integration
 
 ## Architecture & Documentation
