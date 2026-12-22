@@ -1,4 +1,4 @@
-﻿# ModuleDocumentation
+# ModuleDocumentation
 
 6.0.0
 Profile: default
