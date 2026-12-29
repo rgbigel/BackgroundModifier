@@ -63,7 +63,6 @@ Import-Module (Join-Path $ModuleRoot "TranscriptTools.psm1") -Force -WarningActi
 Import-Module (Join-Path $ModuleRoot "PathTools.psm1") -Force -WarningAction SilentlyContinue
 Import-Module (Join-Path $ModuleRoot "ErrorTools.psm1") -Force -WarningAction SilentlyContinue
 Import-Module (Join-Path $ModuleRoot "Validation.psm1") -Force -WarningAction SilentlyContinue
-Import-Module (Join-Path $ModuleRoot "ModeTools.psm1") -Force -WarningAction SilentlyContinue
 Import-Module (Join-Path $ModuleRoot "SummaryTools.psm1") -Force -WarningAction SilentlyContinue
 Import-Module (Join-Path $ModuleRoot "RuntimeContext.psm1") -Force -WarningAction SilentlyContinue
 Import-Module (Join-Path $ModuleRoot "StateTools.psm1") -Force -WarningAction SilentlyContinue
@@ -355,7 +354,7 @@ $ipInfo = @()
 if ($lanAddresses.Count -gt 0) { $ipInfo += "$($lanAddresses[0]) (LAN)" }
 if ($wlanAddresses.Count -gt 0) { $ipInfo += "$($wlanAddresses[0]) (WLAN)" }
 $ipAddresses = if ($ipInfo.Count -gt 0) { $ipInfo -join "`n" } else { "(none)" }
-$renderTime  = (Get-Date).ToString("yyyy-MM-dd HH:mm")
+$renderTime  = (Get-Date).ToString("yyyy-MM-dd HH:mm:ss")
 $efiLabel    = Get-EfiVolumeLabel
 $bcdDefault  = Get-DefaultBcdIdentifier -LogRawOutput:([bool]$BcdRawLogPath) -RawOutputLogPath $BcdRawLogPath
 

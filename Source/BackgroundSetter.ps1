@@ -81,7 +81,6 @@ Import-Module (Join-Path $ModuleRoot "TranscriptTools.psm1") -Force -WarningActi
 Import-Module (Join-Path $ModuleRoot "PathTools.psm1") -Force -WarningAction SilentlyContinue
 Import-Module (Join-Path $ModuleRoot "ErrorTools.psm1") -Force -WarningAction SilentlyContinue
 Import-Module (Join-Path $ModuleRoot "Validation.psm1") -Force -WarningAction SilentlyContinue
-Import-Module (Join-Path $ModuleRoot "ModeTools.psm1") -Force -WarningAction SilentlyContinue
 Import-Module (Join-Path $ModuleRoot "SummaryTools.psm1") -Force -WarningAction SilentlyContinue
 Import-Module (Join-Path $ModuleRoot "RuntimeContext.psm1") -Force -WarningAction SilentlyContinue
 Import-Module (Join-Path $ModuleRoot "StateTools.psm1") -Force -WarningAction SilentlyContinue
@@ -154,7 +153,7 @@ function Render-BackgroundImagesIfNeeded {
             [pscustomobject]@{ Key = "EFI";       Value = $SystemInfo.efiLabel }
             [pscustomobject]@{ Key = "BCD";       Value = $SystemInfo.bcdDefault }
             [pscustomobject]@{ Key = "VolumeInv"; Value = $SystemInfo.volumeInventory }
-            [pscustomobject]@{ Key = "Rendered";  Value = (Get-Date).ToString("yyyy-MM-dd HH:mm") }
+            [pscustomobject]@{ Key = "Rendered";  Value = (Get-Date).ToString("yyyy-MM-dd HH:mm:ss") }
         )
 
         $overlayTitle = "BackgroundModifier - Ver 9.0.0"

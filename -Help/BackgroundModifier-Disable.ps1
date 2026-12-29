@@ -1,1 +1,0 @@
-D:/OneDrive/Git_Repositories/BackgroundModifier/Install/Disable.ps1

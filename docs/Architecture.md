@@ -11,8 +11,8 @@ Changelog:
 
 ---
 title: BackgroundModifier Architecture
-updated: 2026-08-26
-created: 2026-08-16
+updated: 2026-08-26 00:00:00
+created: 2026-08-16 00:00:00
 ---
 
 ## 1. System Context & Responsibilities
