@@ -265,8 +265,7 @@ Write-Host "[OK] Source layout verified"
 Write-Host "--- Verifying required seed assets ---"
 $requiredSeedAssets = @(
     (Join-Path $AssetsSrc "state.json"),
-    (Join-Path $AssetsSrc "DesktopBase.jpg"),
-    (Join-Path $AssetsSrc "LogonBase.jpg")
+    (Join-Path $AssetsSrc "DesktopBase.jpg")
 )
 
 $missingSeedAssets = @()

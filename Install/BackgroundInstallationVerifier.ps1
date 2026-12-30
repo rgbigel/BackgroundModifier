@@ -79,7 +79,6 @@ $DeployedRoot = Split-Path $PSScriptRoot -Parent
 $SeedAssetsRoot = Join-Path $DeployedRoot "assets"
 $SeedStateFile = Join-Path $SeedAssetsRoot "state.json"
 $SeedDesktopBase = Join-Path $SeedAssetsRoot "DesktopBase.jpg"
-$SeedLogonBase = Join-Path $SeedAssetsRoot "LogonBase.jpg"
 $RuntimeStateFile = Join-Path $Global:AssetsRoot "state.json"
 $RuntimeDesktopBase = Join-Path $Global:AssetsRoot "DesktopBase.jpg"
 $RuntimeLogonBase = Join-Path $Global:AssetsRoot "LogonBase.jpg"
@@ -108,7 +107,6 @@ $RequiredFiles = @(
     $RenderToolsModule,
     $SeedStateFile,
     $SeedDesktopBase,
-    $SeedLogonBase,
     $RuntimeStateFile,
     $RuntimeDesktopBase,
     $RuntimeLogonBase

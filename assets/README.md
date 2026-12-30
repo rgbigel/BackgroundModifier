@@ -5,7 +5,8 @@ This folder contains deterministic seed assets deployed by Installer.ps1 and use
 Current required seed files:
 - `state.json` (baseline runtime state scaffold)
 - `DesktopBase.jpg` (baseline desktop base)
-- `LogonBase.jpg` (baseline logon base)
+
+`LogonBase.jpg` is not shipped: Setup copies `DesktopBase.jpg` to the runtime logon base when it is missing.
 
 Rules:
 - Setup seeds missing runtime files from this folder.

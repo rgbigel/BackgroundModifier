@@ -349,7 +349,6 @@ function Initialize-SeedAssets {
     try {
         $requiredSeedFiles = @(
             "DesktopBase.jpg",
-            "LogonBase.jpg",
             "state.json"
         )
 
@@ -389,6 +388,14 @@ function Initialize-SeedAssets {
             else {
                 Write-Host "[OK] Seeded runtime asset: $targetPath"
             }
+        }
+
+        # CRP-394: no logon picture is shipped; a new runtime starts with the desktop base as logon base
+        $logonBase = Join-Path $RuntimeAssetsRoot "LogonBase.jpg"
+        if (-not (Test-Path $logonBase)) {
+            Copy-Item -Path (Join-Path $SeedRoot "DesktopBase.jpg") -Destination $logonBase -Force
+            Write-MutationLog -Operation "CopyItem" -Path (Join-Path $SeedRoot "DesktopBase.jpg") -Target $logonBase
+            Write-Host "[OK] Seeded runtime logon base from the desktop base: $logonBase"
         }
 
         if (-not (Test-Path $RuntimeStateFilePath)) {
