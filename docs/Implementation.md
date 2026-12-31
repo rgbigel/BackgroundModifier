@@ -495,7 +495,6 @@ WARNING: The names of some imported commands from the module 'ModuleName' includ
 - BackgroundSetter.ps1: 16 Import-Module calls
 - BackgroundModifier.ps1: 2 Import-Module calls
 - Setup.ps1: 3 Import-Module calls
-- Installer.ps1: 2 Import-Module calls
 - Test-SharedModuleCompatibility.ps1: 2 Import-Module calls
 
 **Example:**
@@ -548,7 +547,7 @@ These patterns are adapted ideas, not direct code imports.
      - Test Runners: `BackgroundModifier\tools`
 2. **Production Installation & Deployment Governance**:
    - Production install locations are **NOT hardcoded** to any static external path (such as `D:\OneDrive\BTools`).
-   - It is the explicit responsibility of the **Install Component** (`Install/` / `Installation_LCD`) to determine, configure, and provision the active installation destination during setup/deployment.
+   - There is no deployment copy (CRP-510): the DoT launcher starts `Source/BackgroundModifier.ps1` in the repository, and `Install/Setup.ps1`, run from the repository (elevated), registers the scheduled tasks for the repository scripts and provisions the runtime state.
 3. **Runtime State & Log Assets**:
    - Runtime state root: `C:\BackgroundMotives`
    - Runtime assets root: `C:\BackgroundMotives\assets`
